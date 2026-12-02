@@ -1,0 +1,11 @@
+.env
+*.session
+*.session-journal
+__pycache__/
+*.py[cod]
+.venv/
+logs/*
+!logs/.gitkeep
+
+# Telegram credentials and local sessions
+telegram_quiz_session*

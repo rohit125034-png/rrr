@@ -1,0 +1,28 @@
+services:
+  - type: worker
+    name: telegram-quiz-importer-pro
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m app.main
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: TG_API_ID
+        sync: false
+      - key: TG_API_HASH
+        sync: false
+      - key: TG_SESSION_STRING
+        sync: false
+      - key: TG_PHONE
+        value: ""
+      - key: TG_CHANNELS
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: HISTORY_LIMIT
+        value: "0"
+      - key: LOG_LEVEL
+        value: INFO
